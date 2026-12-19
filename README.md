@@ -100,7 +100,7 @@ Follow these steps to run CricScore locally.
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/CricScore-Android-App.git
+   git clone https://github.com/Nabeel1616/CricScore-Android-App.git
    ```
 
 2. Open Android Studio.
